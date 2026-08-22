@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Nunito', 'Quicksand', sans-serif;
+    color: #382956;
+    background-color: #FAF7FE;
+  }
+
+  h1, h2, h3, .font-heading {
+    font-family: 'Comfortaa', 'Nunito', cursive, sans-serif;
+  }
+}
+
+/* Custom cute scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F3E8FF;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #C4B5FD;
+  border-radius: 9999px;
+  border: 2px solid #F3E8FF;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #A78BFA;
+}
+
+/* Soft pastel glass & card styling */
+.pastel-card {
+  background: rgba(255, 255, 255, 0.92);
+  border: 1.5px solid rgba(221, 214, 254, 0.6);
+  box-shadow: 0 4px 20px -2px rgba(167, 139, 250, 0.08), 0 2px 6px -1px rgba(139, 92, 246, 0.04);
+}
+
+.pastel-card-hover {
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.pastel-card-hover:hover {
+  transform: translateY(-3px);
+  border-color: rgba(167, 139, 250, 0.8);
+  box-shadow: 0 10px 25px -4px rgba(167, 139, 250, 0.18), 0 4px 10px -2px rgba(139, 92, 246, 0.08);
+}
+
+/* Soft floating animation */
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.animate-float-slow {
+  animation: floatSlow 4s ease-in-out infinite;
+}
+
+/* Reader Typography presets */
+.font-reader-sans {
+  font-family: 'Nunito', 'Quicksand', sans-serif;
+}
+
+.font-reader-serif {
+  font-family: 'Lora', 'Merriweather', serif;
+}
+
+.font-reader-cute {
+  font-family: 'Patrick Hand', 'Comfortaa', cursive, sans-serif;
+}
+

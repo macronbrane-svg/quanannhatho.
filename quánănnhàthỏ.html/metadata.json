@@ -1,0 +1,8 @@
+{
+  "name": "Quán ăn nhà thỏ",
+  "description": "Website đọc truyện chữ với giao diện dễ thương",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
